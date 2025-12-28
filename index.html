@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+     <h1>Hello Web Pages</h1>
+    <p>Today is: <span id="current-date"></span></p>
+<button onclick="showImage()">Show Picture</button>
+
+<!-- The Picture (Initially Hidden) -->
+<div id="image-container" style="display: none; margin-top: 20px;">
+  <img src="bnnd.png" 
+       alt="Cute Puppy" width="300">
+</div>
+
+<script>
+  function showImage() {
+    // Finds the element with id "image-container" and makes it visible
+    document.getElementById("image-container").style.display = "block";
+  }
+</script>	
+
+</body>
+</html>
+
